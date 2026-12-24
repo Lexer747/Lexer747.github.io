@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Really Simple Licensing (RSL) 1.0, see https://rslstandard.org/rsl -->
+<rsl xmlns="https://rslstandard.org/rsl">
+  <!-- Everything on the site, unless a more specific <content> below matches. -->
+  <content url="https://lexer747.github.io/">
+    <license>
+      <payment type="attribution">
+        <standard>https://creativecommons.org/licenses/by-nc-sa/4.0/</standard>
+      </payment>
+    </license>
+    <copyright type="person" contactUrl="https://github.com/Lexer747">Lexer747</copyright>
+    <terms>https://lexer747.github.io/license.html</terms>
+  </content>
+  <!--
+    Old School RuneScape screenshots and stats. The game content belongs to Jagex and is used under
+    their Fan Content Policy, which can't be transferred or sublicensed. So there is deliberately no
+    <copyright> or Creative Commons license here, only permission to index the pages for search.
+  -->
+  <content url="https://lexer747.github.io/osrs-timeline/">
+    <license>
+      <permits type="usage">search</permits>
+    </license>
+    <terms>https://lexer747.github.io/license.html#osrs</terms>
+  </content>
+</rsl>

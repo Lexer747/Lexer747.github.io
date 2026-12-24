@@ -4,6 +4,8 @@ click [here](https://lexer747.github.io) to read the blog!
 
 This is my personal site.
 
-Todo:
+## Licensing
 
-* use rsl (rslstandard.org) to standardise licenses, do not claim ownership of osrs material except as the photo taker
+My work here is [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Old School RuneScape material belongs to Jagex and is not covered by that license, I only took the screenshots. The terms are published using [RSL](https://rslstandard.org) in [static/license.xml](static/license.xml), and in plain English at [license.html](https://lexer747.github.io/license.html).
+
+Created using intellectual property belonging to Jagex Limited under the terms of Jagex's Fan Content Policy. This content is not endorsed by or affiliated with Jagex.

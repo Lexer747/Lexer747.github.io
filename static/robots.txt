@@ -1,0 +1,5 @@
+# Licensing terms for this site, see https://rslstandard.org
+License: https://lexer747.github.io/license.xml
+
+User-agent: *
+Allow: /

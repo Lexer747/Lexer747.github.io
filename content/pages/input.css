@@ -8,6 +8,21 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Enlarges a timeline pet. Touch screens have no hover, so there a tap focuses the pet instead. */
+@custom-variant pet-active {
+    @media (hover: hover) {
+        &:is(:where(.group):is(:hover, :focus-visible) *) {
+            @slot;
+        }
+    }
+
+    @media (hover: none) {
+        &:is(:where(.group):focus *) {
+            @slot;
+        }
+    }
+}
+
 :root {
     --background-color: oklch(14.5% 0 0)
 }

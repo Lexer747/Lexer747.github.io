@@ -1,0 +1,42 @@
+{{t: header.fragment}}
+
+{{t: sidebar.fragment}}
+
+<div class="min-xl:ml-74 mt-4 mx-4">
+    <div class="xl:flex xl:justify-center flex-wrap break-after-auto">
+        <div class="left"></div>
+        <article class="text-white xl:max-w-240">
+            <br>
+            <h1 class="text-5xl">Licensing</h1>
+            <br>
+            <p>
+                Unless noted below, everything on this site is by {{me:}} and is licensed under
+                <a class="text-cyan-400 hover:text-white" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
+                You can share and adapt it for non-commercial purposes, as long as you credit me with a link back and share your version under the same license.
+            </p>
+            <br>
+            <h2 class="text-3xl" id="osrs">Old School RuneScape</h2>
+            <br>
+            <p>
+                I took the screenshots in <a class="text-cyan-400 hover:text-white" href="{{abs-root:}}osrs-timeline/index.html">my OSRS Journey</a>,
+                but I don't own what's in them. The game and its artwork belong to Jagex, and I use them under Jagex's Fan Content Policy.
+                I can't pass that permission on to you, so the license above only covers whatever rights I hold as the photo taker.
+                To reuse a screenshot you also need to follow Jagex's policy yourself.
+            </p>
+            <br>
+            {{t: osrs-timeline/jagex-credit.fragment}}
+            <br>
+            <h2 class="text-3xl">For machines</h2>
+            <br>
+            <p>
+                These terms are also published in the <a class="text-cyan-400 hover:text-white" href="https://rslstandard.org">Really Simple Licensing</a>
+                format at <a class="text-cyan-400 hover:text-white" href="{{abs-root:}}license.xml">license.xml</a>.
+                For the OSRS pages, that file only allows search indexing.
+            </p>
+            <br>
+        </article>
+        <div class="right"></div>
+    </div>
+</div>
+
+{{t: footer.fragment}}
