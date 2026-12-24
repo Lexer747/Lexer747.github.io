@@ -3,8 +3,9 @@
 ./one-shot.sh
 
 mkdir -p ./bin
-cp ./Lexer747.github.io ./bin/Lexer747.github.io
 pushd ../SSG || exit
+# -s -w strips the symbol table and debug info, to keep the committed binary small
+go build -mod vendor -ldflags="-s -w" -o ../Lexer747.github.io/bin/Lexer747.github.io github.com/Lexer747/SSG || exit
 git rev-parse HEAD &> ../Lexer747.github.io/bin/sha.txt
 popd || exit
 
