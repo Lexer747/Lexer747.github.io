@@ -12,15 +12,13 @@
     <terms>https://lexer747.github.io/license.html</terms>
   </content>
   <!--
-    Old School RuneScape screenshots and stats. There is deliberately no <copyright> here: the game
-    content belongs to Jagex. The license only covers Lexer747's own rights as the photo taker,
-    which the terms page spells out.
+    Old School RuneScape screenshots and stats. The game content belongs to Jagex and is used under
+    their Fan Content Policy, which can't be transferred or sublicensed. So there is deliberately no
+    <copyright> or Creative Commons license here, only permission to index the pages for search.
   -->
   <content url="https://lexer747.github.io/osrs-timeline/">
     <license>
-      <payment type="attribution">
-        <standard>https://creativecommons.org/licenses/by-nc-sa/4.0/</standard>
-      </payment>
+      <permits type="usage">search</permits>
     </license>
     <terms>https://lexer747.github.io/license.html#osrs</terms>
   </content>
