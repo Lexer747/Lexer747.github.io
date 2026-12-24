@@ -17,6 +17,11 @@
                 <a href="./all-screen-shots.html">
                     <span class="ps-4 self-center whitespace-nowrap text-cyan-400 font-semibold text-lg hover:text-white">All Screen Shots</span>
                 </a>
+                <br>
+                <br>
+                <a href="./skill-milestones.html">
+                    <span class="ps-4 self-center whitespace-nowrap text-cyan-400 font-semibold text-lg hover:text-white">99s and 200Ms</span>
+                </a>
             </div>
         <div class="right"></div>
     </div>

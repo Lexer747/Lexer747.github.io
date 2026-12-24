@@ -44,6 +44,9 @@ jobs:
       - name: Verify Tailwindcss
         run: |
           tailwindcss --help
+      - name: Generate skill milestones
+        run: |
+          go run tools/skill-milestones/main.go
       - name: Run
         run: |
            $GITHUB_WORKSPACE/bin/Lexer747.github.io $GITHUB_WORKSPACE

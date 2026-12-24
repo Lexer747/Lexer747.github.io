@@ -1,0 +1,36 @@
+{{t: ../header.fragment}}
+
+{{t: ../sidebar.fragment}}
+
+<div class="min-xl:ml-74 mt-4 mx-4">
+    <div class="xl:flex xl:justify-center flex-wrap break-after-auto">
+        <div class="left"></div>
+            <div class="text-white xl:w-200">
+                <br>
+                <h1 class="text-5xl"> 99s and 200Ms </h1>
+                <br>
+                <table class="w-full max-w-200 text-sm sm:text-lg">
+                    <thead>
+                        <tr class="text-left text-cyan-400">
+                            <th scope="col" class="py-2 pr-4">Skill</th>
+                            <th scope="col" class="py-2 pr-4">99</th>
+                            <th scope="col" class="py-2">200M XP</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {{t: ./skill-milestones-rows.fragment}}
+                    </tbody>
+                </table>
+                <br>
+                <p class="text-sm text-gray-400 max-w-200">
+                    Grey numbers are my current XP.
+                    Dates are when my XP tracker first saw the milestone, so they can be a day late.
+                    A ~ means there was a longer gap between updates, so it could be a few days late.
+                </p>
+                <br>
+            </div>
+        <div class="right"></div>
+    </div>
+</div>
+
+{{t: ../footer.fragment}}

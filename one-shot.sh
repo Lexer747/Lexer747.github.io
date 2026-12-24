@@ -9,6 +9,7 @@ function build() {
     go mod vendor -o vendor/
     go build -mod vendor -o ../Lexer747.github.io/Lexer747.github.io github.com/Lexer747/SSG
     popd &> /dev/null
+    go run tools/skill-milestones/main.go
     ./Lexer747.github.io
 }
 
