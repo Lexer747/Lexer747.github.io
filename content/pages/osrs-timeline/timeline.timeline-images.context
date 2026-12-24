@@ -1,13 +1,13 @@
-<div class="absolute group z-10" style="left: calc(({{timeline-images-x:}} / {{timeline-width-date: ./data/Lexer}}) * 100%); bottom: calc(({{timeline-max-xp: ./data/Lexer}} / {{timeline-height-xp: ./data/Lexer}}) * 100%);">
+<div class="absolute group w-0 pointer-events-none" style="--pet-x: calc(({{timeline-images-x:}} / {{timeline-width-date: ./data/Lexer}}) * 100%); left: var(--pet-x); bottom: calc(({{timeline-max-xp: ./data/Lexer}} / {{timeline-height-xp: ./data/Lexer}}) * 100%);">
     <div class="absolute -translate-x-1/2 z-300
                 px-1 py-0.5 bg-cyan-400 text-white text-[4px] rounded-full
-                cursor-pointer whitespace-nowrap shadow-md transition-all duration-200
+                pointer-events-auto cursor-pointer whitespace-nowrap shadow-md transition-all duration-200
                 border-1
-                group-hover:bg-cyan-600 group-hover:scale-110 group-hover:z-55">
+                group-hover:bg-cyan-600 group-hover:scale-110 group-hover:z-310">
         <span>▼</span>
     </div>
     <img src="{{timeline-fill:}}"
-        class="w-24 h-24 object-contain -translate-x-1/2 translate-y-25/144 block transition-transform duration-250 transform origin-center
-           cursor-pointer group-hover:scale-800 group-hover:z-50 rounded z-5"
+        class="relative w-12 h-12 xl:w-24 xl:h-24 max-w-none object-contain -translate-x-1/2 translate-y-25/144 block transition-transform duration-250 transform origin-[var(--pet-x)_40%]
+           pointer-events-auto cursor-pointer group-hover:scale-600 md:group-hover:scale-1000 xl:group-hover:scale-800 group-hover:z-50 rounded z-5"
     />
 </div>
