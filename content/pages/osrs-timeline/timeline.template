@@ -52,4 +52,8 @@
     {{f: ../../js/carousel-script.js}}
 </script>
 
+<div class="min-xl:ml-74 m-4 text-center">
+    {{t: ./jagex-credit.fragment}}
+</div>
+
 {{t: ../footer.fragment}}
