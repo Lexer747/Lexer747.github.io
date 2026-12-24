@@ -51,7 +51,7 @@
                 <li class="mb-2" >
                     <p>Copyright © {{current-year:}}
                         <span class="text-cyan-400 font-semibold">{{me:}}</span> - <span class="text-gray-500">
-                            Licensed under
+                            <a class="hover:text-white" href="{{abs-root:}}license.html">Licensed</a> under
                             <a class="font-semibold hover:text-white" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
                         </span>
                     </p>

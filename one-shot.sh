@@ -15,3 +15,4 @@ function build() {
 rm -r ./build &> /dev/null
 export TIMEFORMAT="%3lR"
 time build
+cp ./static/* ./build/
