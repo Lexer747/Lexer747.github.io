@@ -1,0 +1,4 @@
+<tr class="border-t border-gray-800">
+    <th scope="row" class="py-2 pr-4 text-left font-semibold">{{timeline-total-milestones-xp:}}</th>
+    <td class="py-2 whitespace-nowrap">{{timeline-total-milestones-date:}}</td>
+</tr>
