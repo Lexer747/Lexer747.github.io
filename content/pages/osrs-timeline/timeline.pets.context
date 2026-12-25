@@ -1,5 +1,5 @@
 <tr class="group/pet pet not-first:border-t border-gray-800 flex max-sm:flex-col max-sm:has-[>td>.no-screenshot]:flex-row gap-x-6 gap-y-2 py-4" data-name="{{pets-name:}}" data-count="{{pets-sort-count:}}" data-date="{{pets-sort-date:}}">
-    <td class="shrink-0 sm:w-md has-[>.no-screenshot]:w-24">{{pets-screenshot:}}</td>
+    <td class="shrink-0 sm:w-sm md:w-md lg:w-xl has-[>.no-screenshot]:w-24">{{pets-screenshot:}}</td>
     <td class="grow">
         <h2 class="text-2xl sm:text-3xl group-has-[>td>.no-screenshot]/pet:text-xl font-semibold">{{pets-name:}}</h2>
         <p class="text-gray-400">{{pets-source:}}</p>

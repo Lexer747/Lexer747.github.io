@@ -1,4 +1,3 @@
-<a href="{{pets-screenshot-url:}}" class="block overflow-hidden rounded-sm aspect-[512/334] bg-gray-900 outline-cyan-400 hover:outline-2 focus-visible:outline-2">
-    <img src="{{pets-screenshot-url:}}" alt="Screenshot of {{pets-name:}}" loading="lazy" decoding="async" data-layout="{{pets-screenshot-layout:}}"
-        class="max-w-none data-[layout=fixed]:w-[149.4%] data-[layout=other]:size-full data-[layout=other]:object-cover" />
+<a href="{{pets-screenshot-url:}}" class="block overflow-hidden rounded-sm bg-gray-900 outline-cyan-400 hover:outline-2 focus-visible:outline-2">
+    <img src="{{pets-screenshot-url:}}" alt="Screenshot of {{pets-name:}}" loading="lazy" decoding="async" class="w-full aspect-[auto_765/503]" />
 </a>
