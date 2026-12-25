@@ -30,42 +30,40 @@
 .image-carousel {
     scrollbar-width: none;
 
-    /* A mouse can't swipe, so it gets a scrollbar and can drag the images. */
+    /* A mouse can't swipe, so it can drag the images instead. */
     @media (hover: hover) and (pointer: fine) {
-        scrollbar-width: auto;
-        /* Some browsers draw the scrollbar on top of the content, so keep the dates clear of it */
-        padding-bottom: 1rem;
         cursor: grab;
         user-select: none;
-
-        &::-webkit-scrollbar {
-            height: 0.875rem;
-        }
-
-        &::-webkit-scrollbar-track {
-            background-color: var(--color-gray-800);
-            border-radius: 9999px;
-        }
-
-        &::-webkit-scrollbar-thumb {
-            /* The rows are very long, without a minimum this would be tiny */
-            min-width: 8rem;
-            background-color: var(--color-gray-500);
-            border-radius: 9999px;
-
-            &:hover, &:active {
-                background-color: var(--color-cyan-400);
-            }
-        }
-
-        /* Firefox. Chrome ignores the styles above when scrollbar-color is set. */
-        @supports not selector(::-webkit-scrollbar) {
-            scrollbar-color: var(--color-gray-500) var(--color-gray-800);
-        }
 
         &.dragging {
             cursor: grabbing;
         }
+    }
+}
+
+/* Added by carousel-script.js, because Firefox has no way to size its own scrollbar. */
+.carousel-scrollbar {
+    display: none;
+    height: 1.25rem;
+    margin-top: 0.75rem;
+    border-radius: 9999px;
+    background-color: var(--color-gray-800);
+
+    @media (hover: hover) and (pointer: fine) {
+        display: block;
+    }
+
+    .carousel-thumb {
+        height: 100%;
+        /* The rows are very long, without a minimum this would be tiny */
+        min-width: 10rem;
+        border-radius: 9999px;
+        background-color: var(--color-gray-500);
+    }
+
+    .carousel-thumb:hover,
+    &.dragging .carousel-thumb {
+        background-color: var(--color-cyan-400);
     }
 }
 
