@@ -1,0 +1,41 @@
+{{t: ../header.fragment}}
+
+{{t: ../sidebar.fragment}}
+
+<div class="min-xl:ml-74 mt-4 mx-4">
+    <div class="xl:flex xl:justify-center flex-wrap break-after-auto">
+        <div class="left"></div>
+            <div class="text-white xl:w-200">
+                <br>
+                <h1 class="text-5xl"> Pets </h1>
+                <br>
+                <p class="text-base text-gray-400">{{pets-total: ./data/Lexer ./images/Lexer ./pet-estimates.json}} pets. The ones in grey are estimates, because there's no screenshot.</p>
+                <br>
+                <table class="block w-full max-w-200" id="pets-table">
+                    <thead class="block sticky top-0 z-10 bg-gray-950 shadow-[inset_0_-2px_0_var(--color-cyan-400)]">
+                        <tr class="flex gap-6 text-left text-cyan-400">
+                            <td class="py-3 text-gray-400">Sort by</td>
+                            <th scope="col" data-sort="date" aria-sort="ascending" class="py-3"><button type="button" class="cursor-pointer hover:text-white">Date<span class="pets-sort-arrow" aria-hidden="true"></span></button></th>
+                            <th scope="col" data-sort="count" class="py-3"><button type="button" class="cursor-pointer hover:text-white">KC<span class="pets-sort-arrow" aria-hidden="true"></span></button></th>
+                            <th scope="col" data-sort="name" class="py-3"><button type="button" class="cursor-pointer hover:text-white">Name<span class="pets-sort-arrow" aria-hidden="true"></span></button></th>
+                        </tr>
+                    </thead>
+                    <tbody class="block">
+                        {{pets: ./data/Lexer ./images/Lexer ./pet-estimates.json}}
+                    </tbody>
+                </table>
+                <br>
+            </div>
+        <div class="right"></div>
+    </div>
+</div>
+
+<script>
+    {{f: ../../js/pets-table.js}}
+</script>
+
+<div class="min-xl:ml-74 m-4 text-center">
+    {{t: ./jagex-credit.fragment}}
+</div>
+
+{{t: ../footer.fragment}}

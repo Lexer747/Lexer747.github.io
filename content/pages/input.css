@@ -67,6 +67,16 @@
     }
 }
 
+#pets-table {
+    [aria-sort="ascending"] .pets-sort-arrow::after {
+        content: " ▲";
+    }
+
+    [aria-sort="descending"] .pets-sort-arrow::after {
+        content: " ▼";
+    }
+}
+
 article {
     p {
         margin: 0.5em;
