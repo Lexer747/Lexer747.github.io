@@ -278,5 +278,24 @@
       "kc-max": 1175,
       "why": "Alex remembers it dropping at around 1,000 KC, which was passed on 14 or 15 August, and carried on because the boss was fun. The March 2024 pet is a duplicate."
     }
+  },
+  {
+    "timestamp": 1705752000,
+    "pet": {
+      "name": "Giant squirrel",
+      "kind": "skilling",
+      "transmog": true,
+      "source": "Hallowed Sepulchre",
+      "kc": 205,
+      "kc-from": "estimate"
+    },
+    "estimate": {
+      "from": "2024-01-15",
+      "to": "2024-01-23",
+      "confidence": "medium",
+      "kc-min": 175,
+      "kc-max": 216,
+      "why": "The dark acorn. With the other untradeables and a few teleports it took about 4000 hallowed marks, at about 24 marks a run. That was passed in this grind of about 37 looted runs, the last big one. KC is worked back from 226 in September 2026."
+    }
   }
 ]
