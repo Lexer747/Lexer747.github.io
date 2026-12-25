@@ -1,0 +1,4 @@
+<div class="mt-3 flex items-center gap-3 text-base text-gray-400">
+    <div class="w-24 shrink-0">{{pets-screenshot:}}</div>
+    <p>{{pets-extra-type:}}, {{pets-source:}}<br><span class="text-white">{{pets-date:}}</span></p>
+</div>
