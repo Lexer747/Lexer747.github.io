@@ -1,0 +1,282 @@
+[
+  {
+    "pet": {
+      "name": "Pet chaos elemental",
+      "kind": "combat",
+      "source": "Chaos Elemental"
+    },
+    "estimate": {
+      "from": "2014-04-03",
+      "confidence": "wide",
+      "kc-max": 170,
+      "why": "Could be any time since the pet came out."
+    }
+  },
+  {
+    "pet": {
+      "name": "Skotos",
+      "kind": "combat",
+      "source": "Skotizo"
+    },
+    "estimate": {
+      "from": "2017-05-04",
+      "to": "2017-05-31",
+      "confidence": "medium",
+      "kc-max": 54,
+      "why": "From memory of using banked totems on release. The pet came out on 4 May 2017."
+    }
+  },
+  {
+    "pet": {
+      "name": "Pet kraken",
+      "kind": "combat",
+      "source": "Kraken"
+    },
+    "estimate": {
+      "from": "2018-01-06",
+      "to": "2018-08-29",
+      "confidence": "medium",
+      "kc-max": 5011,
+      "why": "Between 87 and 99 Slayer, from memory that it was before 99. There's no KC history until February 2020, when it was 5011. First of 2."
+    }
+  },
+  {
+    "timestamp": 1517826489,
+    "pet": {
+      "name": "Beaver",
+      "kind": "skilling",
+      "skill": "Woodcutting",
+      "xp": 7000000
+    },
+    "estimate": {
+      "from": "2017-12-30",
+      "to": "2018-02-25",
+      "confidence": "medium",
+      "xp-min": 1038224,
+      "xp-max": 13034431,
+      "why": "From memory of it being before 99. XP is the middle of the range. First of 4."
+    }
+  },
+  {
+    "timestamp": 1527637192,
+    "pet": {
+      "name": "Rock golem",
+      "kind": "skilling",
+      "skill": "Mining",
+      "xp": 7400000
+    },
+    "estimate": {
+      "from": "2018-04-24",
+      "to": "2018-08-06",
+      "confidence": "medium",
+      "xp-min": 1832966,
+      "xp-max": 13034431,
+      "why": "From memory of it being before 99. XP is the middle of the range."
+    }
+  },
+  {
+    "timestamp": 1528073971,
+    "pet": {
+      "name": "Rocky",
+      "kind": "skilling",
+      "skill": "Thieving",
+      "xp": 7400000
+    },
+    "estimate": {
+      "from": "2017-10-29",
+      "to": "2018-06-06",
+      "confidence": "medium",
+      "xp-min": 1678710,
+      "xp-max": 13034431,
+      "why": "From memory of it being before 99. XP is the middle of the range."
+    }
+  },
+  {
+    "pet": {
+      "name": "Pet smoke devil",
+      "kind": "combat",
+      "source": "Thermonuclear Smoke Devil",
+      "kc": 276,
+      "kc-from": "estimate"
+    },
+    "estimate": {
+      "from": "2018-06-13",
+      "to": "2020-02-15",
+      "confidence": "wide",
+      "kc-max": 276,
+      "why": "Alex remembers it dropping at 200 to 300 KC. They already had 276 KC when the KC history starts, and only did 3 kills at a time for the next year. The earliest date is when they reached 93 Slayer.",
+      "kc-min": 200
+    }
+  },
+  {
+    "timestamp": 1536612679,
+    "pet": {
+      "name": "Rift guardian",
+      "kind": "skilling",
+      "skill": "Runecraft",
+      "xp": 13845241
+    },
+    "estimate": {
+      "from": "2018-08-29",
+      "to": "2018-09-10",
+      "confidence": "good",
+      "xp-min": 13053605,
+      "xp-max": 13845241,
+      "why": "From memory of it being the first XP after 99. Training stopped for six months after this."
+    }
+  },
+  {
+    "pet": {
+      "name": "Baby mole",
+      "kind": "combat",
+      "source": "Giant Mole",
+      "kc": 3207,
+      "kc-from": "estimate"
+    },
+    "estimate": {
+      "to": "2020-02-15",
+      "confidence": "wide",
+      "kc-max": 3207,
+      "why": "Already the KC when the KC history starts, with only small bumps for months after."
+    }
+  },
+  {
+    "pet": {
+      "name": "Prince black dragon",
+      "kind": "combat",
+      "source": "King Black Dragon",
+      "kc": 1078,
+      "kc-from": "estimate"
+    },
+    "estimate": {
+      "to": "2020-02-15",
+      "confidence": "wide",
+      "kc-max": 1078,
+      "why": "Already the KC when the KC history starts, with only small bumps since."
+    }
+  },
+  {
+    "pet": {
+      "name": "Pet snakeling",
+      "kind": "combat",
+      "source": "Zulrah",
+      "kc": 850,
+      "kc-from": "estimate"
+    },
+    "estimate": {
+      "to": "2020-02-15",
+      "confidence": "wide",
+      "kc-min": 800,
+      "kc-max": 900,
+      "why": "KC is from memory. It was already 2742 when the KC history starts. First of 3."
+    }
+  },
+  {
+    "timestamp": 1612217522,
+    "pet": {
+      "name": "Kalphite princess",
+      "kind": "combat",
+      "source": "Kalphite Queen",
+      "kc": 2544,
+      "kc-from": "estimate"
+    },
+    "estimate": {
+      "from": "2021-01-31",
+      "to": "2021-02-01",
+      "confidence": "good",
+      "kc-min": 2332,
+      "kc-max": 2544,
+      "why": "The last big grind, with only small bumps since."
+    }
+  },
+  {
+    "timestamp": 1615488885,
+    "pet": {
+      "name": "Noon",
+      "kind": "combat",
+      "source": "Grotesque Guardians",
+      "kc": 250,
+      "kc-from": "estimate"
+    },
+    "estimate": {
+      "from": "2021-03-08",
+      "to": "2021-03-11",
+      "confidence": "good",
+      "kc-min": 232,
+      "kc-max": 255,
+      "why": "Alex remembers it dropping at about 250 KC, which was passed in this session, and kept killing them afterwards for fun."
+    }
+  },
+  {
+    "timestamp": 1653755283,
+    "pet": {
+      "name": "Pet k'ril tsutsaroth",
+      "kind": "combat",
+      "source": "K'ril Tsutsaroth",
+      "kc": 6176,
+      "kc-from": "estimate"
+    },
+    "estimate": {
+      "from": "2022-05-25",
+      "to": "2022-05-28",
+      "confidence": "good",
+      "kc-min": 6127,
+      "kc-max": 6176,
+      "why": "The last slayer task stopped after 49 KC. Earlier tasks were 72 or more, so the pet probably dropped partway through and ended it."
+    }
+  },
+  {
+    "timestamp": 1679593798,
+    "pet": {
+      "name": "Hellpuppy",
+      "kind": "combat",
+      "source": "Cerberus",
+      "kc": 7385,
+      "kc-from": "estimate"
+    },
+    "estimate": {
+      "from": "2023-03-21",
+      "to": "2023-03-23",
+      "confidence": "good",
+      "kc-min": 7173,
+      "kc-max": 7385,
+      "why": "The last big grind, with only 19 kills since."
+    }
+  },
+  {
+    "timestamp": 1683324325,
+    "pet": {
+      "name": "Ikkle hydra",
+      "kind": "combat",
+      "source": "Alchemical Hydra",
+      "kc": 2272,
+      "kc-from": "estimate"
+    },
+    "estimate": {
+      "from": "2023-04-22",
+      "to": "2023-05-05",
+      "confidence": "good",
+      "kc-min": 2232,
+      "kc-max": 2272,
+      "why": "KC stopped here for good after about 600 kills in a month."
+    }
+  },
+  {
+    "timestamp": 1692114964,
+    "pet": {
+      "name": "Butch",
+      "kind": "combat",
+      "source": "Vardorvis",
+      "kc": 1000,
+      "kc-from": "estimate"
+    },
+    "estimate": {
+      "from": "2023-08-14",
+      "to": "2023-08-16",
+      "confidence": "medium",
+      "kc-min": 852,
+      "kc-max": 1175,
+      "why": "Alex remembers it dropping at around 1,000 KC, which was passed on 14 or 15 August, and carried on because the boss was fun. The March 2024 pet is a duplicate."
+    }
+  }
+]
