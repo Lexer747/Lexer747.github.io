@@ -27,6 +27,22 @@
     --background-color: oklch(14.5% 0 0)
 }
 
+.image-carousel {
+    scrollbar-width: none;
+
+    /* A mouse can't swipe, so it gets a scrollbar and can drag the images. */
+    @media (hover: hover) and (pointer: fine) {
+        scrollbar-width: thin;
+        scrollbar-color: var(--color-gray-600) transparent;
+        cursor: grab;
+        user-select: none;
+
+        &.dragging {
+            cursor: grabbing;
+        }
+    }
+}
+
 article {
     p {
         margin: 0.5em;

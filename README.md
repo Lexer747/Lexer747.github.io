@@ -6,7 +6,6 @@ This is my personal site.
 
 Todo:
 
-* make the osrs timelines scrollable on desktop, currently this only works on mobile
 * add a way to pause the osrs timeline on desktop
 
 ## Licensing
