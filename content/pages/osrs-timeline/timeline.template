@@ -14,15 +14,15 @@
 
         <!-- Timeline -->
         <div class="w-full bg-[#111827] border border-gray-800 rounded-lg p-6 text-xs text-gray-400 select-none">
-            <!-- Top Section -->
-            <div class="flex h-[800px] w-full gap-x-4">
+            <!-- Both graphs are in one grid so that their dates line up, the first is on top for its screenshots -->
+            <div class="grid grid-cols-[auto_minmax(0,1fr)] w-full gap-x-4">
                 <!-- Y Axis -->
-                <div class="flex flex-col justify-between shrink-0 text-right pr-2">
+                <div class="flex flex-col justify-between text-right pr-2">
                     {{timeline-y-axis: ./data/Lexer}}
                 </div>
 
                 <!-- Graph -->
-                <div class="relative h-[800px] w-full bg-slate-900 z-0" >
+                <div class="relative h-[800px] w-full bg-slate-900 z-1">
                     <!-- Graph Data -->
                     <svg viewBox="0 0 {{timeline-width-date: ./data/Lexer}} {{timeline-height-xp: ./data/Lexer}}"
                         preserveAspectRatio="none"
@@ -33,6 +33,22 @@
                     <!-- Graph Highlights -->
                     {{timeline-images: ./data/Lexer}}
                 </div>
+
+                <!-- Y Axis -->
+                <div class="flex flex-col justify-between text-right pr-2">
+                    {{timeline-y-axis: ./data/Lexer totals}}
+                </div>
+
+                <!-- Graph -->
+                <div class="relative h-[400px] w-full bg-slate-900 z-0">
+                    <!-- Graph Data -->
+                    <svg viewBox="0 0 {{timeline-width-date: ./data/Lexer totals}} {{timeline-height-xp: ./data/Lexer totals}}"
+                        preserveAspectRatio="none"
+                        class="absolute inset-0 w-full h-full overflow-visible -scale-y-100">
+                            {{timeline-points: ./data/Lexer totals}}
+                            {{timeline-images-lines: ./data/Lexer totals}}
+                    </svg>
+                </div>
             </div>
             <!-- X Axis -->
             <div class="flex justify-between w-full pt-3 pl-[80px]">
@@ -41,6 +57,9 @@
             <!-- Key -->
             <div class="flex-wrap flex w-full pt-3 pl-[80px]">
                 {{timeline-key: ./data/Lexer}}
+            </div>
+            <div class="flex-wrap flex w-full pl-[80px]">
+                {{timeline-key: ./data/Lexer totals}}
             </div>
         </div>
         <br>
