@@ -1,0 +1,26 @@
+# Merges a PR by moving main up to its latest commit, when the fast-forward label is added.
+# GitHub's own rebase button rewrites the commits, which removes their signatures.
+name: Fast-forward
+
+on:
+  pull_request:
+    types: [labeled]
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  merge:
+    if: github.event.label.name == 'fast-forward' && github.event.pull_request.base.ref == 'main'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      # force=false makes this fail if main has commits which the PR doesn't
+      - run: gh api -X PATCH "repos/$REPO/git/refs/heads/main" -f sha="$SHA" -F force=false
+        env:
+          SHA: ${{ github.event.pull_request.head.sha }}
+      # Moving main with the built-in token doesn't trigger the deploy, so start it here
+      - run: gh workflow run static.yml -R "$REPO" --ref main
