@@ -8,9 +8,6 @@
             <div class="text-white xl:w-240">
                 <br>
                 <h1 class="text-5xl"> Pets </h1>
-                <br>
-                <p class="text-base text-gray-400">{{pets-total: ./data/Lexer ./images/Lexer ./pet-estimates.json}} pets. The ones in grey are estimates, because there's no screenshot.</p>
-                <br>
                 <table class="block w-full max-w-240" id="pets-table">
                     <thead class="block sticky top-0 z-10 bg-gray-950 shadow-[inset_0_-2px_0_var(--color-cyan-400)]">
                         <tr class="flex gap-6 text-left text-cyan-400">
