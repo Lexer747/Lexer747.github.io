@@ -7,7 +7,7 @@
         <span>▼</span>
     </div>
     <img src="{{timeline-fill:}}"
-        class="relative w-12 h-12 xl:w-24 xl:h-24 max-w-none object-contain -translate-x-1/2 translate-y-25/144 block transition-transform duration-250 transform origin-[var(--pet-x)_40%]
+        class="relative w-12 h-12 xl:w-24 xl:h-24 max-w-none object-contain -translate-x-1/2 mb-3 xl:mb-4 block transition-transform duration-250 transform origin-[var(--pet-x)_40%]
            pointer-events-auto cursor-pointer pet-active:scale-600 md:pet-active:scale-1000 xl:pet-active:scale-800 pet-active:z-50 rounded z-5"
     />
 </div>
