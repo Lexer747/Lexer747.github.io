@@ -1,18 +1,24 @@
-I can't believe it took me this long in [acci-ping]'s life (breif explainer here) to finally reliase how
-`vim`, `emacs`, `git log` and many many others don't ruin your terminal history! It's with alternate buffer.
+I can't believe it took me this long in [acci-ping]'s life (<!--breif explainer here-->) to finally reliase how
+`vim`, `emacs`, `git log` and many many others don't ruin your terminal history! It's with **alternate buffer**.
 
-In case you don't know the history of [acci-ping] it's ruined your terminal history since it's first inception
-back when it was written in haskell as completely frivolous side-project. The simplicity of it for me has
+In case you don't know the history of [acci-ping] it's destroyed terminal history since it's first inception
+back when it was written in haskell [^1] as completely frivolous side-project. The simplicity of it for me has
 always been that spitting out `printf` or `console.log` is enough to write a terminal application that can be
 fully featured.
 
 This blog is a public service announcement to use alternate buffers and not make the same mistake I did. First
 a bit of background in how to "setup" a terminal for use in an application like [acci-ping], you should
-familiarise yourself with "raw mode[^?]" as you don't want line-endings or other escapes done by your
-programming language of choice. Once that is setup you can now use alternate buffers!
+familiarise yourself with "raw mode[^2]" and ANSI control/escape codes[^3] as you don't want line-endings or
+other escapes done by your programming language of choice. Once that is setup you can now use alternate
+buffers! Here's an absolutely minimal `go` example:
 
 <!-- check the defer order of the below -->
 ```go
+import (
+    "os"
+    "golang.org/x/term"
+)
+
 stdinFd := os.Stdin.Fd()
 stdout := os.Stdout
 oldState, _ := term.MakeRaw(stdinFd)
@@ -26,8 +32,8 @@ defer func() { stdout.Write([]byte(CSI + "?1049l" + CSI + "?25h")) } () // put t
 // main application here!
 ```
 
-And just like that all the strings you write to stdout will now not ruin the history, you can safely use the
-clear screen control sequence (`\033[2J`) and not worry about how this will affect the users prompt (PS1).
+And just like that all the strings you write to stdout will now not destroy the history, you can safely use
+the clear screen control sequence (`\033[2J`) and not worry about how this will affect the users prompt (PS1).
 
 ## [acci-ping] details
 
@@ -47,10 +53,54 @@ In terms how I specifically integrated using the alternate buffer there was a fe
   crash in a rouge go-routine would leave the terminal in this broken state.
   <!-- todo docuemnt this commit and PR -->
 
+
+## Helpful Sources
+Sources I used to figure out this stuff:
+
+1. https://learn.microsoft.com/en-us/windows/console/console-virtual-terminal-sequences#alternate-screen-buffer
+2. https://invisible-island.net/xterm/ctlseqs/ctlseqs.html#h2-The-Alternate-Screen-Buffer
+
 ### Test Approach
 
+The terminal testing in [acci-ping] is already pretty extensive and lent itself well to this alternate buffer
+approach. We make a fake terminal and have terminal setup such that it can take in file handles instead of
+always using `os.Stdin`/`os.Stdout` thus we can have complete control of the bytes the code is expecting.
 
+Thus letting us write this pretty comprehensive test:
 
+```go
+/ TestTerminalAlternateScreen ensures that ctrl-c alone doesn't leave the alternate screen (since something may
+// still be drawing) and that only the first cleanup writes anything.
+func TestTerminalAlternateScreen(t *testing.T) {
+        stdin, stdout, term, _, err := th.NewTestTerminal()
+        assert.NilError(t, err)
+        ctx, cancelFunc := context.WithCancelCause(t.Context())
+        defer cancelFunc(nil)
+        cleanup, err := term.StartRaw(ctx, cancelFunc, nil, nil)
+        assert.NilError(t, err)
+        assert.Equal(t, ansi.EnterAlternateScreen+ansi.HideCursor, stdout.ReadString(t))
+
+        assert.NilError(t, term.ClearScreen(terminal.MoveHome))
+        assert.Equal(t, ansi.Clear+ansi.Home, stdout.ReadString(t))
+
+        stdin.WriteCtrlC(t)
+        <-ctx.Done()
+        assert.ErrorIs(t, context.Cause(ctx), terminal.UserCancelled)
+        term.Print("still drawing")
+        assert.Equal(t, "still drawing", stdout.ReadString(t))
+
+        cleanup()
+        cleanup() // ensure idempotent
+        term.Print("summary")
+        assert.Equal(t, ansi.ExitAlternateScreen+ansi.ShowCursor+"summary", stdout.ReadString(t))
+
+        // Back on the main screen, clearing must preserve the history by scrolling.
+        assert.NilError(t, term.ClearScreen(terminal.MoveHome))
+        assert.Equal(t, ansi.EraseInDisplay(ansi.CursorToScreenEnd)+strings.Repeat("\n", 5)+ansi.Home, stdout.ReadString(t))
+}
+```
+
+<!-- todo tenses -->
 
 <br>
 
@@ -62,9 +112,11 @@ In terms how I specifically integrated using the alternate buffer there was a fe
 
 #### Footnotes
 
-
-[^?]: Raw mode is most literally described by https://linux.die.net/man/3/cfmakeraw about half way down in the
+[^1]: PingPlotter as it was called https://github.com/Lexer747/PingPlotter
+[^2]: Raw mode is most literally described by https://linux.die.net/man/3/cfmakeraw about half way down in the
     "Raw mode" section. But more plainly it just allows acci-ping to take direct control of the bytes being
     written and read from the standard io.
+[^3]: Control codes: https://en.wikipedia.org/wiki/ANSI_escape_code
+    https://github.com/Lexer747/acci-ping/blob/main/terminal/ansi/ansi.go
 
 [acci-ping]: https://github.com/Lexer747/acci-ping
