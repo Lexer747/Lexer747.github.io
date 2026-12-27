@@ -1,6 +1,4 @@
-# Alternate Buffer IS COOL
-
-I cna't believe it took me this long in [acci-ping]'s life (breif explainer here) to finally reliase how
+I can't believe it took me this long in [acci-ping]'s life (breif explainer here) to finally reliase how
 `vim`, `emacs`, `git log` and many many others don't ruin your terminal history! It's with alternate buffer.
 
 In case you don't know the history of [acci-ping] it's ruined your terminal history since it's first inception
@@ -25,7 +23,32 @@ stdout.Write([]byte(CSI + "?1049h"))
 // and hide the cursor
 stdout.Write([]byte(CSI + "?25l"))
 defer func() { stdout.Write([]byte(CSI + "?1049l" + CSI + "?25h")) } () // put the terminal back to the main buffer
+// main application here!
 ```
+
+And just like that all the strings you write to stdout will now not ruin the history, you can safely use the
+clear screen control sequence (`\033[2J`) and not worry about how this will affect the users prompt (PS1).
+
+## [acci-ping] details
+
+In terms how I specifically integrated using the alternate buffer there was a few hacks I had to undo. <!-- todo ref the commit and PR-->
+
+* The main application was "clearing the screen" by sending `\033[2J` then a height's worth of new lines. This
+  now needed to stop doing that height's worth of new lines as that just scrolled the screen pointlessly.
+* I had to specifically change the order in which the go-routines were torn-down as I wanted the terminal
+  library to encapsulate all this behaviour itself. Previously it was split with the graphing and main app
+  code. This helped the `drawframe` subcommand work better too.
+* Correctly `select` on the terminal size updates and the context cancelling this was also potentially causing
+  tearing as the program exited.
+* Unfortunately an extra `mutex` is needed on `terminal` as we need to guard the exiting and teardown
+  sequence, this means every draw call is getting one `mutex` check each time. But it's the only way to ensure
+  correctness across a given graph draw.
+* There was also a much bigger than this blog post topic about fixing up my lax approach to panicking as a
+  crash in a rouge go-routine would leave the terminal in this broken state.
+  <!-- todo docuemnt this commit and PR -->
+
+### Test Approach
+
 
 
 
