@@ -12,7 +12,7 @@ popd || exit
 git add ./bin/Lexer747.github.io
 git add ./bin/sha.txt
 git commit -m "Publishing $(date)"
-date +"%Y-%m-%d" &> ./published.content
+echo -n "$(date +"%Y-%m-%d")" &> ./published.content
 
 echo "Move the published.content into the correct file"
 echo "Commit the update and push to finish the publication"
