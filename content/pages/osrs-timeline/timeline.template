@@ -2,7 +2,7 @@
 
 {{t: ../sidebar.fragment}}
 
-{{timeline-init: ./data/Lexer ./images/Lexer/Pets}}
+{{timeline-init: ./data/Lexer ./images/Lexer/Pets ./pet-estimates.json ./pet-hours.json}}
 
 <div class="xl:flex xl:justify-center flex-wrap break-after-auto text-white">
     <div class="left flex-3"></div>
@@ -14,7 +14,7 @@
 
         <!-- Timeline -->
         <div class="w-full bg-[#111827] border border-gray-800 rounded-lg p-6 text-xs text-gray-400 select-none">
-            <!-- Both graphs are in one grid so that their dates line up, the first is on top for its screenshots -->
+            <!-- All the graphs are in one grid so that their edges line up, the first is on top for its screenshots -->
             <div class="grid grid-cols-[auto_minmax(0,1fr)] w-full gap-x-4">
                 <!-- Y Axis -->
                 <div class="flex flex-col justify-between text-right pr-2">
@@ -64,8 +64,64 @@
                     {{timeline-x-axis: ./data/Lexer totals}}
                 </div>
                 <!-- Key -->
-                <div class="col-span-2 flex-wrap flex w-full pt-3 pl-[80px]">
+                <div class="col-span-2 flex-wrap flex w-full pt-3 pb-16 pl-[80px]">
                     {{timeline-key: ./data/Lexer totals}}
+                </div>
+
+                <!-- Y Axis -->
+                <div class="flex flex-col justify-between text-right pr-2">
+                    {{timeline-y-axis: ./data/Lexer skills-prediction}}
+                </div>
+
+                <!-- Graph -->
+                <div class="relative h-[800px] w-full bg-slate-900 z-0" style="--timeline-width: {{timeline-width-date: ./data/Lexer skills-prediction}}">
+                    <!-- Graph Data -->
+                    <svg viewBox="0 0 {{timeline-width-date: ./data/Lexer skills-prediction}} {{timeline-height-xp: ./data/Lexer skills-prediction}}"
+                        preserveAspectRatio="none"
+                        class="absolute inset-0 w-full h-full overflow-visible -scale-y-100">
+                            {{timeline-area: ./data/Lexer skills-prediction}}
+                            {{timeline-points: ./data/Lexer skills-prediction}}
+                            {{timeline-predicted: ./data/Lexer skills-prediction}}
+                            {{timeline-images-lines: ./data/Lexer skills-prediction}}
+                    </svg>
+                    {{timeline-labels: ./data/Lexer skills-prediction}}
+                </div>
+
+                <!-- X Axis -->
+                <div class="col-span-2 flex justify-between w-full pt-3 pl-[80px]">
+                    {{timeline-x-axis: ./data/Lexer skills-prediction}}
+                </div>
+                <!-- Key -->
+                <div class="col-span-2 flex-wrap flex w-full pt-3 pb-16 pl-[80px]">
+                    {{timeline-key: ./data/Lexer skills-prediction}}
+                </div>
+
+                <!-- Y Axis -->
+                <div class="flex flex-col justify-between text-right pr-2">
+                    {{timeline-y-axis: ./data/Lexer pets-prediction}}
+                </div>
+
+                <!-- Graph -->
+                <div class="relative h-[400px] w-full bg-slate-900 z-0" style="--timeline-width: {{timeline-width-date: ./data/Lexer pets-prediction}}">
+                    <!-- Graph Data -->
+                    <svg viewBox="0 0 {{timeline-width-date: ./data/Lexer pets-prediction}} {{timeline-height-xp: ./data/Lexer pets-prediction}}"
+                        preserveAspectRatio="none"
+                        class="absolute inset-0 w-full h-full overflow-visible -scale-y-100">
+                            {{timeline-area: ./data/Lexer pets-prediction}}
+                            {{timeline-points: ./data/Lexer pets-prediction}}
+                            {{timeline-predicted: ./data/Lexer pets-prediction}}
+                            {{timeline-images-lines: ./data/Lexer pets-prediction}}
+                    </svg>
+                    {{timeline-labels: ./data/Lexer pets-prediction}}
+                </div>
+
+                <!-- X Axis -->
+                <div class="col-span-2 flex justify-between w-full pt-3 pl-[80px]">
+                    {{timeline-x-axis: ./data/Lexer pets-prediction}}
+                </div>
+                <!-- Key -->
+                <div class="col-span-2 flex-wrap flex w-full pt-3 pl-[80px]">
+                    {{timeline-key: ./data/Lexer pets-prediction}}
                 </div>
             </div>
         </div>
