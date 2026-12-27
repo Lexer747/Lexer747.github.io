@@ -79,23 +79,6 @@
     }
   },
   {
-    "pet": {
-      "name": "Pet smoke devil",
-      "kind": "combat",
-      "source": "Thermonuclear Smoke Devil",
-      "kc": 276,
-      "kc-from": "estimate"
-    },
-    "estimate": {
-      "from": "2018-06-13",
-      "to": "2020-02-15",
-      "confidence": "wide",
-      "kc-max": 276,
-      "why": "Alex remembers it dropping at 200 to 300 KC. They already had 276 KC when the KC history starts, and only did 3 kills at a time for the next year. The earliest date is when they reached 93 Slayer.",
-      "kc-min": 200
-    }
-  },
-  {
     "timestamp": 1536612679,
     "pet": {
       "name": "Rift guardian",
@@ -109,7 +92,7 @@
       "confidence": "good",
       "xp-min": 13053605,
       "xp-max": 13845241,
-      "why": "From memory of it being the first XP after 99. Training stopped for six months after this."
+      "why": "From memory of it being the first XP after 99. Training stopped for six months after this. It isn't with the other pets in a screenshot from 29 August."
     }
   },
   {
@@ -121,11 +104,11 @@
       "kc-from": "estimate"
     },
     "estimate": {
-      "to": "2020-02-15",
+      "to": "2018-08-29",
       "confidence": "wide",
       "kc-min": 800,
       "kc-max": 900,
-      "why": "KC is from memory. It was already 2742 when the KC history starts. First of 3."
+      "why": "From memory of it dropping at 800 to 900 KC. A screenshot from 29 August 2018 shows it was already owned. First of 3."
     }
   },
   {
