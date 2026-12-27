@@ -1,17 +1,19 @@
-I can't believe it took me this long in [acci-ping]'s life (A TUI for measuring and recoding network latency
+I can't believe it took me this long in [acci-ping]'s life (a TUI for measuring and recording network latency
 (ping)) to finally realise how `vim`, `emacs`, `git log` and many many others don't ruin your terminal
 history! It's with **alternate buffer**.
 
-In case you don't know the history of [acci-ping] it's destroyed terminal history since it's first inception
+In case you don't know the history of [acci-ping], it's destroyed terminal history since it's first inception
 back when it was written in haskell [^1] as completely frivolous side-project. The simplicity of it for me has
 always been that spitting out `printf` or `console.log` is enough to write a terminal application that can be
 fully featured.
 
-This blog is a public service announcement to use alternate buffers and not make the same mistake I did. First
-a bit of background in how to "setup" a terminal for use in an application like [acci-ping], you should
-familiarise yourself with "raw mode[^2]" and ANSI control/escape codes[^3] as you don't want line-endings or
-other escapes done by your programming language of choice. Once that is setup you can now use alternate
-buffers! Here's an absolutely minimal `go` example:
+This blog is a public service announcement to use alternate buffers and not make the same mistake I did!
+
+Firstly, a bit of background in how to setup a terminal: you should familiarise yourself with "raw mode[^2]"
+and ANSI control/escape codes[^3] as you don't want line-endings or other escapes done by your programming
+language of choice. Once that is setup you can now use alternate buffers!
+
+Here's an absolutely minimal `go` example:
 
 ```go
 import (
@@ -32,25 +34,25 @@ defer func() { stdout.Write([]byte(CSI + "?1049l" + CSI + "?25h")) } () // put t
 // main application here!
 ```
 
-And just like that all the strings you write to stdout will now not destroy the history, you can safely use
-the clear screen control sequence (`\033[2J`) and not worry about how this will affect the users prompt (PS1).
+And just like that all the strings you write to standard out will now not destroy the history. You can safely
+use the clear screen control sequence (`\033[2J`) and not worry about how this will affect the users prompt
+(PS1).
 
 ## [acci-ping] details
 
-In terms how I specifically integrated using the alternate buffer there was a few hacks I had to undo.
+In terms how I specifically integrated using the alternate buffer there was a few hacks I had to undo. PR
 [#52](https://github.com/Lexer747/acci-ping/pull/52) and commit:
-[37d820aefa](https://github.com/Lexer747/acci-ping/commit/37d820aefa365207e501526bd912073894513db5) are the
-source.
+[37d820aefa](https://github.com/Lexer747/acci-ping/commit/37d820aefa365207e501526bd912073894513db5).
 
-* The main application was "clearing the screen" by sending `\033[2J` then a height's worth of new lines. This
-  now needed to stop doing that height's worth of new lines as that just scrolled the screen pointlessly.
+* The main application was "clearing the screen" by sending `\033[2J` then a heights worth of new lines. This
+  now needed to stop doing that heights worth of new lines as that just scrolled the screen pointlessly.
 * I had to specifically change the order in which the go-routines were torn-down as I wanted the terminal
   library to encapsulate all this behaviour itself. Previously it was split with the graphing and main app
   code. This helped the `drawframe` subcommand work better too.
 * Correctly `select` on the terminal size updates and the context cancelling this was also potentially causing
   tearing as the program exited.
-* Unfortunately an extra `mutex` is needed on `terminal` as we need to guard the exiting and teardown
-  sequence, this means every draw call is getting one `mutex` check each time. But it's the only way to ensure
+* Unfortunately, an extra `mutex` is needed on `terminal` as we need to guard the exiting and teardown
+  sequence. This means every draw call is getting one `mutex` check each time, but it's the only way to ensure
   correctness across a given graph draw.
 * There was also a much bigger than this blog post topic about fixing up my lax approach to panicking as a
   crash in a rouge go-routine would leave the terminal in this broken state.
@@ -70,13 +72,13 @@ in [acci-ping].
 ### Test Approach
 
 The terminal testing in [acci-ping] is already pretty extensive and lent itself well to this alternate buffer
-approach. We make a fake terminal and have terminal setup such that it can take in file handles instead of
-always using `os.Stdin`/`os.Stdout` thus we can have complete control of the bytes the code is expecting.
+approach. We make a fake terminal and have the terminal setup such that it can take in file handles instead of
+always using `os.Stdin`/`os.Stdout`, thus we can have complete control of the bytes the code is expecting.
 
-Thus letting us write this pretty comprehensive test:
+This lets us write this comprehensive test:
 
 ```go
-/ TestTerminalAlternateScreen ensures that ctrl-c alone doesn't leave the alternate screen (since something may
+// TestTerminalAlternateScreen ensures that ctrl-c alone doesn't leave the alternate screen (since something may
 // still be drawing) and that only the first cleanup writes anything.
 func TestTerminalAlternateScreen(t *testing.T) {
         stdin, stdout, term, _, err := th.NewTestTerminal()
