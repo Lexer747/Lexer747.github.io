@@ -32,6 +32,6 @@ mkdir "$dir"/images
 echo "" > "$dir"/images/.gitkeep
 echo "TODO :)" > "$dir"/content.md
 echo "" > "$dir"/notes.txt
-echo "UNKNOWN" > "$dir"/published.content
+echo -n "UNKNOWN" > "$dir"/published.content
 echo "" > "$dir"/revisions.content
-echo "UNKNOWN Title" > "$dir"/title.content
+echo -n "UNKNOWN Title" > "$dir"/title.content
