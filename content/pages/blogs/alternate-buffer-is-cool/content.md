@@ -1,5 +1,6 @@
-I can't believe it took me this long in [acci-ping]'s life (<!--breif explainer here-->) to finally reliase how
-`vim`, `emacs`, `git log` and many many others don't ruin your terminal history! It's with **alternate buffer**.
+I can't believe it took me this long in [acci-ping]'s life (A TUI for measuring and recoding network latency
+(ping)) to finally realise how `vim`, `emacs`, `git log` and many many others don't ruin your terminal
+history! It's with **alternate buffer**.
 
 In case you don't know the history of [acci-ping] it's destroyed terminal history since it's first inception
 back when it was written in haskell [^1] as completely frivolous side-project. The simplicity of it for me has
@@ -12,7 +13,6 @@ familiarise yourself with "raw mode[^2]" and ANSI control/escape codes[^3] as yo
 other escapes done by your programming language of choice. Once that is setup you can now use alternate
 buffers! Here's an absolutely minimal `go` example:
 
-<!-- check the defer order of the below -->
 ```go
 import (
     "os"
@@ -37,7 +37,10 @@ the clear screen control sequence (`\033[2J`) and not worry about how this will 
 
 ## [acci-ping] details
 
-In terms how I specifically integrated using the alternate buffer there was a few hacks I had to undo. <!-- todo ref the commit and PR-->
+In terms how I specifically integrated using the alternate buffer there was a few hacks I had to undo.
+[#52](https://github.com/Lexer747/acci-ping/pull/52) and commit:
+[37d820aefa](https://github.com/Lexer747/acci-ping/commit/37d820aefa365207e501526bd912073894513db5) are the
+source.
 
 * The main application was "clearing the screen" by sending `\033[2J` then a height's worth of new lines. This
   now needed to stop doing that height's worth of new lines as that just scrolled the screen pointlessly.
@@ -51,7 +54,7 @@ In terms how I specifically integrated using the alternate buffer there was a fe
   correctness across a given graph draw.
 * There was also a much bigger than this blog post topic about fixing up my lax approach to panicking as a
   crash in a rouge go-routine would leave the terminal in this broken state.
-  <!-- todo docuemnt this commit and PR -->
+  [fac6fcc96c](https://github.com/Lexer747/acci-ping/commit/fac6fcc96c37c5222532fbdfd74288f07fdb1284)
 
 
 ## Helpful Sources
@@ -59,6 +62,10 @@ Sources I used to figure out this stuff:
 
 1. https://learn.microsoft.com/en-us/windows/console/console-virtual-terminal-sequences#alternate-screen-buffer
 2. https://invisible-island.net/xterm/ctlseqs/ctlseqs.html#h2-The-Alternate-Screen-Buffer
+
+I list these because the more people who can find and read about this the better! It's really a powerful
+standard that I was blissfully unaware of until recently. In-spite of already implementing ANSI escape codes
+in [acci-ping].
 
 ### Test Approach
 
