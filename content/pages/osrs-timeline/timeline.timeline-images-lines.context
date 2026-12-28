@@ -2,5 +2,6 @@
     stroke-dasharray="6 6"
     vector-effect="non-scaling-stroke"
     stroke="#ffffff"
+    stroke-opacity="0.4"
     fill="none"
     d="M {{timeline-images-x:}} 0 L {{timeline-images-x:}} {{timeline-max-xp: ./data/Lexer}}" />
