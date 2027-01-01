@@ -1,5 +1,8 @@
 <p class="credits-powered-by">
     Powered by <a class="link" href="https://templeosrs.com/">TempleOSRS</a> &amp;
-    <a class="link" href="https://runelite.net/">RuneLite</a>'s screenshot plugin -
-    last XP drop: {{timeline-last-xp: ./data/Lexer}} - last sync: {{t: ./last-sync.fragment}}
+    <a class="link" href="https://runelite.net/">RuneLite</a>'s screenshot plugin
+    <br>
+    Last XP drop: {{timeline-last-xp: ./data/Lexer}}
+    <br>
+    Last sync: {{t: ./last-sync.fragment}}
 </p>
