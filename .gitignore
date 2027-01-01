@@ -4,17 +4,20 @@ Lexer747.github.io
 __debug_bin**
 
 # too many images for now
-content/pages/osrs-timeline/images/Also Lexer/*
-content/pages/osrs-timeline/images/Lexer747/*
-content/pages/osrs-timeline/images/Lexer/Boss Kills/*
-content/pages/osrs-timeline/images/Lexer/Clue Scroll Rewards/*
-content/pages/osrs-timeline/images/Lexer/Collection Log/*
-# content/pages/osrs-timeline/images/Lexer/Combat Achievements/*
-content/pages/osrs-timeline/images/Lexer/Deaths/*
-content/pages/osrs-timeline/images/Lexer/Kingdom Rewards/*
-# content/pages/osrs-timeline/images/Lexer/Levels/*
-content/pages/osrs-timeline/images/Lexer/BA High Gambles/*
-# content/pages/osrs-timeline/images/Lexer/Pets/*
-content/pages/osrs-timeline/images/Lexer/Quests/*
-content/pages/osrs-timeline/images/Lexer/Untradeable Drops/*
-content/pages/osrs-timeline/images/Lexer/Wilderness Loot Chest/*
+content/pages/osrs/images/Also Lexer/*
+content/pages/osrs/images/Lexer747/*
+content/pages/osrs/images/Lexer/Boss Kills/*
+content/pages/osrs/images/Lexer/Clue Scroll Rewards/*
+content/pages/osrs/images/Lexer/Collection Log/*
+# content/pages/osrs/images/Lexer/Combat Achievements/*
+content/pages/osrs/images/Lexer/Deaths/*
+content/pages/osrs/images/Lexer/Kingdom Rewards/*
+# content/pages/osrs/images/Lexer/Levels/*
+content/pages/osrs/images/Lexer/BA High Gambles/*
+# content/pages/osrs/images/Lexer/Pets/*
+content/pages/osrs/images/Lexer/Quests/*
+content/pages/osrs/images/Lexer/Untradeable Drops/*
+content/pages/osrs/images/Lexer/Wilderness Loot Chest/*
+
+# The folder's old name. A pull leaves the ignored images behind in it, and the sync would commit them
+content/pages/osrs-timeline/
