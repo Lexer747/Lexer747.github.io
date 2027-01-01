@@ -14,7 +14,8 @@
                         <tr class="flex gap-6 text-left text-cyan-400">
                             <td class="py-3 text-gray-400">Sort by</td>
                             <th scope="col" data-sort="date" aria-sort="ascending" class="py-3"><button type="button" class="cursor-pointer hover:text-white">Date<span class="pets-sort-arrow" aria-hidden="true"></span></button></th>
-                            <th scope="col" data-sort="count" class="py-3"><button type="button" class="cursor-pointer hover:text-white">KC<span class="pets-sort-arrow" aria-hidden="true"></span></button></th>
+                            <th scope="col" data-sort="kc" class="py-3"><button type="button" class="cursor-pointer hover:text-white">KC<span class="pets-sort-arrow" aria-hidden="true"></span></button></th>
+                            <th scope="col" data-sort="xp" class="py-3"><button type="button" class="cursor-pointer hover:text-white">XP<span class="pets-sort-arrow" aria-hidden="true"></span></button></th>
                             <th scope="col" data-sort="name" class="py-3"><button type="button" class="cursor-pointer hover:text-white">Name<span class="pets-sort-arrow" aria-hidden="true"></span></button></th>
                         </tr>
                     </thead>

@@ -5,6 +5,9 @@ const petsBody = pets[0].parentElement;
 // Pets where even the year isn't known have a huge number for the date
 const undated = (pet) => Number(pet.dataset.date) > 1e12;
 
+// Only some pets have a KC or an XP, the rest are hidden when sorting by it
+const missing = (pet, key) => pet.dataset[key] === '';
+
 function sortPets(header, descending) {
     const key = header.dataset.sort;
     const compare = key === 'name'
@@ -20,6 +23,7 @@ function sortPets(header, descending) {
         }
         return descending ? compare(b, a) : compare(a, b);
     });
+    pets.forEach((pet) => { pet.hidden = missing(pet, key); });
     petsBody.append(...pets);
 }
 
