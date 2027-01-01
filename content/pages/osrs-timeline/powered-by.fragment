@@ -1,0 +1,4 @@
+<p class="text-base text-gray-400">
+    Powered by <a class="text-cyan-400 hover:text-white" href="https://templeosrs.com/">TempleOSRS</a> &amp;
+    <a class="text-cyan-400 hover:text-white" href="https://runelite.net/">RuneLite</a>'s screenshot plugin - last sync: {{t: ./last-sync.fragment}}
+</p>

@@ -33,6 +33,7 @@
 </div>
 
 <div class="min-xl:ml-74 m-4 text-center">
+    {{t: ./powered-by.fragment}}
     {{t: ./jagex-credit.fragment}}
 </div>
 
