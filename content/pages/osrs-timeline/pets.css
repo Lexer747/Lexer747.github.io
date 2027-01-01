@@ -1,0 +1,212 @@
+.pets-page {
+    margin: 1rem 1rem 0;
+    color: var(--white);
+}
+
+@media (min-width: 80rem) {
+    .pets-page { margin-left: 18.5rem; }
+
+    .pets-content {
+        max-width: 60rem;
+        margin: 0 auto;
+    }
+}
+
+.pets-title {
+    font-size: 3rem;
+    line-height: 1;
+}
+
+/* A block, because the rows of a real table can't stack on phones */
+.pets-table,
+.pets-list {
+    display: block;
+}
+
+.pets-table {
+    max-width: 60rem;
+}
+
+/* The sort buttons, which stay at the top while scrolling */
+.pets-sort {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--gray-950);
+    box-shadow: inset 0 -2px 0 var(--cyan-400);
+
+    th, td {
+        padding: 0.75rem 0;
+    }
+}
+
+.pets-sort-options {
+    display: flex;
+    gap: 1.5rem;
+    color: var(--cyan-400);
+}
+
+.pets-sort-label {
+    color: var(--gray-400);
+}
+
+@media (hover: hover) {
+    .pets-sort-button:hover {
+        color: var(--white);
+    }
+}
+
+[aria-sort="ascending"] .pets-sort-arrow::after {
+    content: " ▲";
+}
+
+[aria-sort="descending"] .pets-sort-arrow::after {
+    content: " ▼";
+}
+
+/* Each pet */
+.pets-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem 1.5rem;
+    padding: 1rem 0;
+}
+
+.pets-row + .pets-row {
+    border-top: 1px solid var(--gray-800);
+}
+
+.pets-screenshot {
+    flex-shrink: 0;
+}
+
+.pets-screenshot-link {
+    display: block;
+    overflow: hidden;
+    border-radius: 0.25rem;
+    background: var(--gray-900);
+}
+
+.pets-screenshot-link:focus-visible {
+    outline: 2px solid var(--cyan-400);
+}
+
+.pets-screenshot-image {
+    width: 100%;
+    /* The size of the game window, until the screenshot has loaded */
+    aspect-ratio: auto 765 / 503;
+}
+
+.pets-no-screenshot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 512 / 334;
+    border: 1px dashed var(--gray-700);
+    border-radius: 0.25rem;
+    color: var(--gray-500);
+}
+
+.pets-details {
+    flex-grow: 1;
+}
+
+.pets-name {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 600;
+}
+
+.pets-source {
+    color: var(--gray-400);
+}
+
+/* Or the XP, for skilling pets */
+.pets-kc {
+    margin-top: 0.5rem;
+    color: var(--cyan-400);
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+}
+
+.pets-xp {
+    color: var(--cyan-400);
+}
+
+.pets-estimate {
+    color: var(--gray-400);
+}
+
+@media (min-width: 40rem) {
+    .pets-row { flex-direction: row; }
+    .pets-screenshot { width: 24rem; }
+
+    .pets-name {
+        font-size: 1.875rem;
+        line-height: 2.25rem;
+    }
+
+    .pets-kc {
+        font-size: 1.5rem;
+        line-height: 2rem;
+    }
+}
+
+@media (min-width: 48rem) {
+    .pets-screenshot { width: 28rem; }
+}
+
+@media (min-width: 64rem) {
+    .pets-screenshot { width: 36rem; }
+}
+
+/* Pets without a screenshot are smaller, and never stack */
+.pets-row:has(> .pets-screenshot > .pets-no-screenshot) {
+    flex-direction: row;
+
+    .pets-screenshot {
+        width: 6rem;
+    }
+
+    .pets-name {
+        font-size: 1.25rem;
+        line-height: 1.75rem;
+    }
+
+    .pets-kc {
+        margin-top: 0;
+        font-size: 1.125rem;
+        line-height: 1.75rem;
+    }
+}
+
+/* Duplicates and transmogs, inside of the pet's row */
+.pets-extra {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+    color: var(--gray-400);
+    font-size: 1rem;
+    line-height: 1.5rem;
+}
+
+.pets-extra-screenshot {
+    flex-shrink: 0;
+    width: 6rem;
+}
+
+.pets-extra-kc {
+    color: var(--cyan-400);
+}
+
+.pets-extra-xp {
+    display: block;
+    color: var(--cyan-400);
+}
+
+.pets-extra-date {
+    display: block;
+    color: var(--white);
+}

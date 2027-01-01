@@ -1,0 +1,33 @@
+.license-page {
+    margin: 1rem 1rem 0;
+    color: var(--white);
+}
+
+@media (min-width: 80rem) {
+    .license-page { margin-left: 18.5rem; }
+
+    .license-text {
+        max-width: 60rem;
+        margin: 0 auto;
+    }
+}
+
+.license-text p {
+    margin: 0.5em;
+}
+
+.license-title,
+.license-heading {
+    display: inline-block;
+    margin: 2rem 2rem 2rem 0.25rem;
+}
+
+.license-title {
+    font-size: 3rem;
+    line-height: 1;
+}
+
+.license-heading {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+}

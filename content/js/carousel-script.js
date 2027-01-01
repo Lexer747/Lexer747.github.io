@@ -1,5 +1,5 @@
 // Target all carousels on the page
-const carousels = document.querySelectorAll('.image-carousel');
+const carousels = document.querySelectorAll('.screenshots-carousel');
 
 carousels.forEach((carousel) => {
     let scrollInterval;
@@ -8,10 +8,10 @@ carousels.forEach((carousel) => {
     const seed = Math.random() * 1.8;
 
     const scrollbar = document.createElement('div');
-    scrollbar.className = 'carousel-scrollbar';
+    scrollbar.className = 'screenshots-scrollbar';
     scrollbar.ariaHidden = 'true';
     const thumb = document.createElement('div');
-    thumb.className = 'carousel-thumb';
+    thumb.className = 'screenshots-thumb';
     scrollbar.append(thumb);
     carousel.after(scrollbar);
 

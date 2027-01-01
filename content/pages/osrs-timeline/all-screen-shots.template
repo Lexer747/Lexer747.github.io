@@ -2,34 +2,30 @@
 
 {{t: ../sidebar.fragment}}
 
-<div class="min-xl:ml-74 mt-4 mx-4">
-    <div class="xl:flex xl:justify-center flex-wrap break-after-auto">
-        <div class="left"></div>
-            <div class="text-white xl:max-w-240">
-                <br>
-                <h1 class="text-5xl"> My OSRS Journey </h1>
-                <br>
+<div class="screenshots-page">
+    <div class="screenshots-content">
+        <br>
+        <h1 class="screenshots-title"> My OSRS Journey </h1>
+        <br>
 
-                <h2 class="text-3xl"> Pets </h2>
-                <div class="w-full overflow-hidden py-4">
-                    <ul class="flex overflow-x-auto max-w-full gap-4 px-4 image-carousel">
-                        {{image-carousel: ./images/Lexer/Pets/}}
-                    </ul>
-                </div>
-                <h2 class="text-3xl"> Sailing </h2>
-                <div class="w-full overflow-hidden py-4">
-                    <ul class="flex overflow-x-auto max-w-full gap-4 px-4 image-carousel">
-                        {{image-carousel: ./images/Lexer/Levels/}}
-                    </ul>
-                </div>
-                <h2 class="text-3xl"> Combat Achievements </h2>
-                <div class="w-full overflow-hidden py-4">
-                    <ul class="flex overflow-x-auto max-w-full gap-4 px-4 image-carousel">
-                        {{image-carousel: ./images/Lexer/Combat Achievements/}}
-                    </ul>
-                </div>
-            </div>
-        <div class="right"></div>
+        <h2 class="screenshots-heading"> Pets </h2>
+        <div class="screenshots-gallery">
+            <ul class="screenshots-carousel">
+                {{image-carousel: ./images/Lexer/Pets/}}
+            </ul>
+        </div>
+        <h2 class="screenshots-heading"> Sailing </h2>
+        <div class="screenshots-gallery">
+            <ul class="screenshots-carousel">
+                {{image-carousel: ./images/Lexer/Levels/}}
+            </ul>
+        </div>
+        <h2 class="screenshots-heading"> Combat Achievements </h2>
+        <div class="screenshots-gallery">
+            <ul class="screenshots-carousel">
+                {{image-carousel: ./images/Lexer/Combat Achievements/}}
+            </ul>
+        </div>
     </div>
 </div>
 
@@ -37,7 +33,7 @@
     {{f: ../../js/carousel-script.js}}
 </script>
 
-<div class="min-xl:ml-74 m-4 text-center">
+<div class="credits">
     {{t: ./powered-by.fragment}}
     {{t: ./jagex-credit.fragment}}
 </div>

@@ -1,1 +1,1 @@
-<span class="absolute bottom-full pb-1.5 -translate-x-1/2 whitespace-nowrap text-white" style="left: min(calc(({{timeline-images-x:}} / var(--timeline-width)) * 100%), 100% - 1rem);">{{timeline-fill:}}</span>
+<span class="timeline-label" style="left: min(calc(({{timeline-images-x:}} / var(--timeline-width)) * 100%), 100% - 1rem);">{{timeline-fill:}}</span>

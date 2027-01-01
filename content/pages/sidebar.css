@@ -1,0 +1,114 @@
+/* The sidebar is only on wide screens, the rest have the topbar and the footer */
+.sidebar {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    flex-direction: column;
+    width: 16rem;
+    height: 100vh;
+    overflow-y: auto;
+    background: var(--cyan-950);
+    color: var(--white);
+    font-weight: 500;
+}
+
+@media (min-width: 80rem) {
+    .sidebar { display: flex; }
+}
+
+.sidebar-home {
+    display: flex;
+    align-items: center;
+    margin: 1.25rem 1.25rem 0;
+    padding-left: 0.625rem;
+}
+
+.sidebar-title {
+    padding-left: 1rem;
+    color: var(--cyan-400);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.sidebar-line {
+    flex-shrink: 0;
+    width: 13rem;
+    margin: 1.25rem 0.75rem 0.75rem;
+    border-radius: 0.25rem;
+    color: var(--gray-400);
+}
+
+.sidebar-intro {
+    padding: 0.5rem;
+}
+
+.sidebar-intro + .sidebar-line {
+    margin-top: 0.75rem;
+}
+
+.sidebar-page {
+    display: flex;
+    align-items: center;
+    margin: 0 0.5rem 0.5rem;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    color: var(--gray-400);
+}
+
+.sidebar-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-right: 0.75rem;
+    color: var(--gray-600);
+    transition: color 75ms;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    padding: 0.5rem 0.5rem 1rem;
+}
+
+.sidebar-socials {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-social {
+    display: flex;
+    margin-left: 0.5rem;
+}
+
+.sidebar-social-name {
+    padding-left: 0.5rem;
+    white-space: nowrap;
+}
+
+.sidebar-me {
+    color: var(--cyan-400);
+    font-weight: 600;
+}
+
+.sidebar-license {
+    color: var(--gray-500);
+}
+
+.sidebar-license-name {
+    font-weight: 600;
+}
+
+@media (hover: hover) {
+    .sidebar-home:hover .sidebar-title,
+    .sidebar-page:hover,
+    .sidebar-page:hover .sidebar-icon,
+    .sidebar-license a:hover {
+        color: var(--white);
+    }
+
+    .sidebar-page:hover {
+        background: var(--cyan-900);
+    }
+}

@@ -1,1 +1,1 @@
-<span class="text-gray-400">{{pets-estimate:}}</span>
+<span class="pets-estimate">{{pets-estimate:}}</span>

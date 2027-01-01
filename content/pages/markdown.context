@@ -2,20 +2,16 @@
 
 {{t: sidebar.fragment}}
 
-<div class="min-xl:ml-74 mt-4 mx-4">
-    <div class="xl:flex xl:justify-center flex-wrap break-after-auto">
-        <div class="left"></div>
-        <article class="text-white xl:max-w-240">
+<div class="blog-page">
+    <article class="blog">
 
-            <br>
-            <h1>{{markdown-title:}}</h1>
-            <br>
+        <br>
+        <h1>{{markdown-title:}}</h1>
+        <br>
 
-        {{markdown-content:}}
+    {{markdown-content:}}
 
-        </article>
-        <div class="right"></div>
-    </div>
+    </article>
 </div>
 
 {{t: footer.fragment}}

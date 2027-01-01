@@ -1,0 +1,37 @@
+/* The home page, which lists the blogs */
+.home-blogs {
+    margin-top: 2rem;
+    color: var(--white);
+    font-weight: 500;
+    text-align: center;
+}
+
+@media (min-width: 80rem) {
+    .home-blogs { margin-left: 16rem; }
+}
+
+.home-blog {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+}
+
+.home-blog + .home-blog {
+    margin-top: 0.5rem;
+}
+
+/* SSG adds "-published" to the class of each blog */
+.home-blog-published {
+    color: var(--gray-500);
+    font-size: 1rem;
+    line-height: 1.5rem;
+}
+
+@media (hover: hover) {
+    .home-blog:hover {
+        color: var(--cyan-400);
+    }
+
+    .home-blog:hover .home-blog-published {
+        color: var(--cyan-500);
+    }
+}

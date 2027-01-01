@@ -1,0 +1,24 @@
+.osrs-page {
+    margin: 1rem 1rem 0;
+    color: var(--white);
+}
+
+.osrs-title {
+    font-size: 3rem;
+    line-height: 1;
+}
+
+.osrs-page-link {
+    padding-left: 1rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+@media (min-width: 80rem) {
+    .osrs-page { margin-left: 18.5rem; }
+
+    .osrs-content {
+        width: fit-content;
+        margin: 0 auto;
+    }
+}

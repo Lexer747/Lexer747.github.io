@@ -1,0 +1,212 @@
+.blog-page {
+    margin: 1rem 1rem 0;
+    color: var(--white);
+
+    /* Only for quotes */
+    --yellow-400: oklch(85.2% 0.199 91.936);
+    --blue-400: oklch(70.7% 0.165 254.624);
+    --blue-950: oklch(28.2% 0.091 267.935);
+}
+
+@media (min-width: 80rem) {
+    .blog-page { margin-left: 18.5rem; }
+
+    .blog {
+        max-width: 60rem;
+        margin: 0 auto;
+    }
+}
+
+/* The markdown of each blog, which doesn't have any classes */
+.blog {
+    p {
+        margin: 0.5em;
+    }
+
+    ul {
+        margin: 0.5em;
+
+        li {
+            padding: 0.1em;
+
+            ul {
+                margin-left: 1em;
+
+                li {
+                    ul {
+                        margin-left: 1em;
+
+                        li {
+                            list-style: "‒ " inside;
+
+                            &::marker {
+                                color: var(--cyan-100);
+                            }
+                        }
+                    }
+
+                    list-style: square inside;
+
+                    &::marker {
+                        color: var(--cyan-200);
+                    }
+                }
+            }
+
+            list-style: disc inside;
+
+            &::marker {
+                color: var(--cyan-400);
+            }
+        }
+    }
+
+    ol {
+        margin: 0.5em;
+
+        li {
+            ol {
+                margin-left: 1em;
+
+                li {
+                    ol {
+                        margin-left: 1em;
+
+                        li {
+                            margin-left: 1em;
+                            padding: 0.1em;
+                            list-style-type: decimal;
+
+                            &::marker {
+                                color: var(--cyan-100);
+                            }
+                        }
+                    }
+
+                    margin-left: 1em;
+                    padding: 0.1em;
+                    list-style-type: decimal;
+
+                    &::marker {
+                        color: var(--cyan-200);
+                    }
+                }
+            }
+
+            margin-left: 1em;
+            padding: 0.1em;
+            list-style-type: decimal;
+
+            &::marker {
+                color: var(--cyan-400);
+            }
+        }
+    }
+
+    .chroma {
+        margin-left: 0.5em;
+        padding: 0.5em;
+        display: block;
+        overflow-x: auto;
+        border-radius: 2px;
+    }
+
+    .Lexer747-link,
+    .footnote-ref,
+    .footnote-return {
+        color: var(--cyan-400);
+
+        @media (hover: hover) {
+            &:hover {
+                color: var(--cyan-100);
+            }
+        }
+    }
+
+    .footnotes, h4 {
+        color: var(--gray-400);
+    }
+
+    h1 {
+        display: inline-block;
+        margin: 2rem 2rem 2rem 0.25rem;
+        font-size: 3rem;
+        line-height: 1;
+    }
+
+    h2 {
+        display: inline-block;
+        margin: 2rem 2rem 2rem 0.25rem;
+        font-size: 1.875rem;
+        line-height: 2.25rem;
+    }
+
+    h3, h4, h5, h6 {
+        display: inline-block;
+        margin: 0.5rem 0.5rem 0.5rem 0.25rem;
+        font-size: 1.25rem;
+        line-height: 1.75rem;
+    }
+
+    h1>*,
+    h2>*,
+    h3>*,
+    h4>*,
+    h5>* {
+        white-space: nowrap;
+        display: inline-block;
+    }
+
+    p>code,
+    h3>code,
+    li>code {
+        color: rgb(255, 123, 114);
+    }
+
+    .anchor {
+        margin-right: 0.5em;
+        margin-bottom: 2px;
+        color: var(--gray-400);
+
+        @media (hover: hover) {
+            &:hover {
+                color: var(--white);
+            }
+        }
+    }
+
+    --blockquote-size: 0.2em;
+
+    blockquote {
+        background-color: color-mix(in oklab, var(--gray-800) 70%, transparent);
+        border-left: var(--blockquote-size) solid color-mix(in oklab, var(--gray-400) 70%, transparent);
+        margin: 0.25em;
+        padding: 0.15em;
+        border-radius: 2px;
+    }
+
+    .blockquote-caption {
+        background-color: color-mix(in oklab, var(--gray-800) 70%, transparent);
+        border-left: var(--blockquote-size) solid color-mix(in oklab, var(--yellow-400) 70%, transparent);
+        margin: 0.25em;
+        margin-left: 2em;
+        padding: 0.15em;
+        border-radius: 2px;
+    }
+
+    .blockquote-cyan {
+        background-color: color-mix(in oklab, var(--cyan-950) 70%, transparent);
+        border-left: var(--blockquote-size) solid color-mix(in oklab, var(--cyan-400) 70%, transparent);
+        margin: 0.25em;
+        padding: 0.15em;
+        border-radius: 2px;
+    }
+
+    .blockquote-blue {
+        background-color: color-mix(in oklab, var(--blue-950) 70%, transparent);
+        border-left: var(--blockquote-size) solid color-mix(in oklab, var(--blue-400) 70%, transparent);
+        margin: 0.25em;
+        padding: 0.15em;
+        border-radius: 2px;
+    }
+}

@@ -1,5 +1,5 @@
 const petsTable = document.getElementById('pets-table');
-const pets = [...petsTable.querySelectorAll('.pet')];
+const pets = [...petsTable.querySelectorAll('.pets-row')];
 const petsBody = pets[0].parentElement;
 
 // Pets where even the year isn't known have a huge number for the date

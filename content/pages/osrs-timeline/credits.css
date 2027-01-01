@@ -1,0 +1,21 @@
+/* At the bottom of every OSRS page */
+.credits {
+    margin: 1rem;
+    text-align: center;
+}
+
+@media (min-width: 80rem) {
+    .credits { margin-left: 18.5rem; }
+}
+
+.credits-powered-by {
+    color: var(--gray-400);
+    font-size: 1rem;
+    line-height: 1.5rem;
+}
+
+.credits-jagex {
+    color: var(--gray-400);
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}

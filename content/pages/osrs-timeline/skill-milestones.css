@@ -1,0 +1,67 @@
+.milestones-page {
+    margin: 1rem 1rem 0;
+    color: var(--white);
+}
+
+@media (min-width: 80rem) {
+    .milestones-page { margin-left: 18.5rem; }
+
+    .milestones-content {
+        max-width: 50rem;
+        margin: 0 auto;
+    }
+}
+
+.milestones-title {
+    font-size: 3rem;
+    line-height: 1;
+}
+
+.milestones-table {
+    width: 100%;
+    max-width: 50rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+
+    th, td {
+        padding: 0.5rem 1rem 0.5rem 0;
+        text-align: left;
+    }
+
+    th:last-child, td:last-child {
+        padding-right: 0;
+    }
+}
+
+@media (min-width: 40rem) {
+    .milestones-table {
+        font-size: 1.125rem;
+        line-height: 1.75rem;
+    }
+}
+
+.milestones-columns {
+    color: var(--cyan-400);
+}
+
+.milestones-row {
+    border-top: 1px solid var(--gray-800);
+
+    th {
+        font-weight: 600;
+    }
+}
+
+.milestones-skill-date,
+.milestones-total-date {
+    white-space: nowrap;
+}
+
+@media (min-width: 40rem) {
+    .milestones-boss-date { white-space: nowrap; }
+}
+
+/* The XP or KC so far, for milestones which haven't been reached */
+.milestones-progress {
+    color: var(--gray-500);
+}

@@ -1,4 +1,4 @@
-<div class="mt-3 flex items-center gap-3 text-base text-gray-400">
-    <div class="w-24 shrink-0">{{pets-screenshot:}}</div>
-    <p>{{pets-extra-type:}}, {{pets-source:}}<br><span class="text-cyan-400">{{pets-count:}}</span><span class="block empty:hidden text-cyan-400">{{pets-xp:}}</span><span class="block text-white">{{pets-date:}}</span></p>
+<div class="pets-extra">
+    <div class="pets-extra-screenshot">{{pets-screenshot:}}</div>
+    <p>{{pets-extra-type:}}, {{pets-source:}}<br><span class="pets-extra-kc">{{pets-count:}}</span><span class="pets-extra-xp">{{pets-xp:}}</span><span class="pets-extra-date">{{pets-date:}}</span></p>
 </div>

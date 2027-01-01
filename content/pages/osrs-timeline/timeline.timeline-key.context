@@ -1,1 +1,1 @@
-<span class="mx-1 px-1 pb-2"><span class="text-[{{timeline-key-colour:}}]">▉</span>={{timeline-fill:}} </span>
+<span class="timeline-key-entry"><span style="color: {{timeline-key-colour:}}">▉</span>={{timeline-fill:}} </span>

@@ -33,17 +33,6 @@ jobs:
         uses: actions/checkout@v6
       - name: Setup Pages
         uses: actions/configure-pages@v6
-      - name: Setup Tailwindcss
-        env:
-          TAILWINDCSS_VERSION: 4.1.8
-        run: |
-          time curl -sLO https://github.com/tailwindlabs/tailwindcss/releases/download/v${{ env.TAILWINDCSS_VERSION }}/tailwindcss-linux-x64
-          mv tailwindcss-linux-x64 tailwindcss
-          chmod u+x tailwindcss
-          echo "$PWD/" >> "$GITHUB_PATH"
-      - name: Verify Tailwindcss
-        run: |
-          tailwindcss --help
       - name: Run
         run: |
            $GITHUB_WORKSPACE/bin/Lexer747.github.io $GITHUB_WORKSPACE

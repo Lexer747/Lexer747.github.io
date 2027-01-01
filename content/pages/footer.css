@@ -1,0 +1,29 @@
+.footer {
+    padding: 1rem;
+    background: var(--cyan-950);
+    color: var(--white);
+    text-align: center;
+}
+
+@media (min-width: 80rem) {
+    .footer { display: none; }
+}
+
+.footer-me {
+    color: var(--cyan-400);
+    font-weight: 600;
+}
+
+.footer-license {
+    color: var(--gray-500);
+}
+
+.footer-license-name {
+    font-weight: 600;
+}
+
+@media (hover: hover) {
+    .footer-license a:hover {
+        color: var(--white);
+    }
+}

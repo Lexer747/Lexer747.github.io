@@ -1,0 +1,84 @@
+.screenshots-page {
+    margin: 1rem 1rem 0;
+    color: var(--white);
+}
+
+@media (min-width: 80rem) {
+    .screenshots-page { margin-left: 18.5rem; }
+
+    .screenshots-content {
+        max-width: 60rem;
+        margin: 0 auto;
+    }
+}
+
+.screenshots-title {
+    font-size: 3rem;
+    line-height: 1;
+}
+
+.screenshots-heading {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+}
+
+.screenshots-gallery {
+    padding: 1rem 0;
+    overflow: hidden;
+}
+
+.screenshots-carousel {
+    display: flex;
+    gap: 1rem;
+    padding: 0 1rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    /* A mouse can't swipe, so it can drag the images instead. */
+    @media (hover: hover) and (pointer: fine) {
+        cursor: grab;
+        -webkit-user-select: none;
+        user-select: none;
+
+        &.dragging {
+            cursor: grabbing;
+        }
+    }
+}
+
+.screenshots-item {
+    flex-shrink: 0;
+    width: 32rem;
+}
+
+.screenshots-image {
+    width: 100%;
+    height: 25rem;
+    object-fit: contain;
+}
+
+/* Added by carousel-script.js, because Firefox has no way to size its own scrollbar. */
+.screenshots-scrollbar {
+    display: none;
+    height: 1.25rem;
+    margin-top: 0.75rem;
+    border-radius: 9999px;
+    background-color: var(--gray-800);
+
+    @media (hover: hover) and (pointer: fine) {
+        display: block;
+    }
+}
+
+.screenshots-thumb {
+    height: 100%;
+    /* The rows are very long, without a minimum this would be tiny */
+    min-width: 10rem;
+    border-radius: 9999px;
+    background-color: var(--gray-500);
+}
+
+.screenshots-thumb:hover,
+.screenshots-scrollbar.dragging .screenshots-thumb {
+    background-color: var(--cyan-400);
+}

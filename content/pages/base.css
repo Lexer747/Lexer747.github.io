@@ -1,0 +1,132 @@
+/*
+ * Shared by every page: the colours, the reset and the smallest building blocks. Everything else is in the css file next
+ * to the page which uses it, with classes which start with the name of that page. SSG joins the files into output.css.
+ */
+:root {
+    --white: #fff;
+
+    --gray-400: oklch(70.7% 0.022 261.325);
+    --gray-500: oklch(55.1% 0.027 264.364);
+    --gray-600: oklch(44.6% 0.03 256.802);
+    --gray-700: oklch(37.3% 0.034 259.733);
+    --gray-800: oklch(27.8% 0.033 256.848);
+    --gray-900: oklch(21% 0.034 264.665);
+    --gray-950: oklch(13% 0.028 261.692);
+
+    --cyan-100: oklch(95.6% 0.045 203.388);
+    --cyan-200: oklch(91.7% 0.08 205.041);
+    --cyan-400: oklch(78.9% 0.154 211.53);
+    --cyan-500: oklch(71.5% 0.143 215.221);
+    --cyan-600: oklch(60.9% 0.126 221.723);
+    --cyan-900: oklch(39.8% 0.07 227.392);
+    --cyan-950: oklch(30.2% 0.056 229.695);
+}
+
+/* Reset, so that elements only have the styles which a page gives them */
+*,
+::before,
+::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+}
+
+html {
+    line-height: 1.5;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    tab-size: 4;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: inherit;
+}
+
+b, strong {
+    font-weight: bolder;
+}
+
+code, kbd, samp, pre {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 1em;
+}
+
+/* Stops footnote numbers from moving the lines apart */
+sub, sup {
+    position: relative;
+    font-size: 75%;
+    line-height: 0;
+    vertical-align: baseline;
+}
+
+sub { bottom: -0.25em; }
+sup { top: -0.5em; }
+
+ol, ul {
+    list-style: none;
+}
+
+img, svg {
+    display: block;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+button {
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+hr {
+    height: 1px;
+    border-top: 1px solid;
+    color: inherit;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    background: var(--gray-950);
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+}
+
+/* Keeps the footer at the bottom of short pages */
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+
+/* Building blocks */
+.link {
+    color: var(--cyan-400);
+}
+
+@media (hover: hover) {
+    .link:hover,
+    .me-link:hover {
+        color: var(--white);
+    }
+}

@@ -1,6 +1,6 @@
-<tr class="border-t border-gray-800">
-    <th scope="row" class="py-2 pr-4 text-left font-semibold">{{timeline-kc-milestones-boss:}}</th>
-    <td class="py-2 pr-4 sm:whitespace-nowrap">{{timeline-kc-milestones-1:}}</td>
-    <td class="py-2 pr-4 sm:whitespace-nowrap">{{timeline-kc-milestones-100:}}</td>
-    <td class="py-2 sm:whitespace-nowrap">{{timeline-kc-milestones-10k:}}</td>
+<tr class="milestones-row">
+    <th scope="row">{{timeline-kc-milestones-boss:}}</th>
+    <td class="milestones-boss-date">{{timeline-kc-milestones-1:}}</td>
+    <td class="milestones-boss-date">{{timeline-kc-milestones-100:}}</td>
+    <td class="milestones-boss-date">{{timeline-kc-milestones-10k:}}</td>
 </tr>

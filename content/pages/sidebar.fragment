@@ -1,101 +1,75 @@
-<div class="max-xl:hidden fixed top-0 left-0 h-screen max-w-64 xl:w-64 bg-cyan-950 text-white" aria-label="Sidebar">
-    <div class="h-full overflow-y-auto">
-        <a class="flex flex-row items-center ps-2.5 m-5 group" href="{{home-url:}}">
-            <img src="{{image-url: ../images/flower.svg}}" viewBox="0 0 600 600" width="80" height="80" />
-            <span class="ps-4 self-center whitespace-nowrap text-cyan-400 font-semibold text-lg group-hover:text-white">Lexer747</span>
-        </a>
-        <hr class="m-3 w-52 rounded-sm h-px text-gray-400">
-        <ul class="space-y-2 font-medium">
-            <li class="flex flex-row items-center p-2 group">
-                <p>Hi I'm Alex, I write programs, play games and occasionally post my thoughts on the internet.</p>
-            </li>
-            <hr class="m-3 w-52 rounded-sm h-px text-gray-400">
-            <a href="{{home-url:}}" class="mx-2 flex items-center text-center p-2 rounded-lg hover:bg-cyan-900 group">
-                <svg class="w-5 h-5 transition duration-75 text-gray-600 group-hover:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="23" height="22" fill="currentColor" viewBox="0 0 245 295">
-                  {{f: ../images/pages.svg}}
-                </svg>
-                <span class="ms-3 text-gray-400 group-hover:text-white">All Posts</span>
-            </a>
-            <a href="{{abs-root:}}osrs-timeline/index.html" class="m-2 flex items-center text-center p-2 rounded-lg hover:bg-cyan-900 group">
-                <svg class="w-5 h-5 transition duration-75 text-gray-600 group-hover:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="23" height="22" fill="currentColor" viewBox="0 0 800 800">
-                    {{f: ../images/thirdparty/events-outlined-calendar.svg}}
-                </svg>
-                <span class="ms-3 text-gray-400 group-hover:text-white">OSRS Journey</span>
-            </a>
-        </ul>
+<div class="sidebar" aria-label="Sidebar">
+    <a class="sidebar-home" href="{{home-url:}}">
+        <img src="{{image-url: ../images/flower.svg}}" viewBox="0 0 600 600" width="80" height="80" />
+        <span class="sidebar-title">Lexer747</span>
+    </a>
+    <hr class="sidebar-line">
+    <p class="sidebar-intro">Hi I'm Alex, I write programs, play games and occasionally post my thoughts on the internet.</p>
+    <hr class="sidebar-line">
+    <a class="sidebar-page" href="{{home-url:}}">
+        <svg class="sidebar-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="23" height="22" fill="currentColor" viewBox="0 0 245 295">
+            {{f: ../images/pages.svg}}
+        </svg>
+        <span>All Posts</span>
+    </a>
+    <a class="sidebar-page" href="{{abs-root:}}osrs-timeline/index.html">
+        <svg class="sidebar-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="23" height="22" fill="currentColor" viewBox="0 0 800 800">
+            {{f: ../images/thirdparty/events-outlined-calendar.svg}}
+        </svg>
+        <span>OSRS Journey</span>
+    </a>
 
-        <div class="sticky top-[100vh] flex items-center p-2" aria-label="Sidebar Footer">
-            <ul class="space-y-2 font-medium">
-                <li>
-                    <ul class="flex flex-wrap items-center justify-center text-gray-900">
-                        <li class="flex flex-row flex-nowrap items-center ml-2 group">
-                            <a class="flex text-cyan-400 group-hover:text-white" href="https://github.com/Lexer747">
-                                <svg viewBox="0 0 100 100" width="24" height="24" fill="currentColor">{{f: ../images/thirdparty/github.svg}}</svg>
-                                <span class="ps-2 self-center whitespace-nowrap">Github</span>
-                            </a>
-                        </li>
-                        <li class="flex flex-row flex-nowrap items-center ml-2 group">
-                            <a class="flex text-cyan-400 group-hover:text-white" href="https://www.linkedin.com/in/alex-lewis-718332137/">
-                                <svg viewBox="0 0 100 100" width="24" height="24" fill="currentColor">{{f: ../images/thirdparty/linkedin.svg}}</svg>
-                                <span class="ps-2 self-center whitespace-nowrap">LinkedIn</span>
-                            </a>
-                        </li>
-                        <li class="flex flex-row flex-nowrap items-center ml-2 group">
-                            <a class="flex text-cyan-400 group-hover:text-white" href="https://steamcommunity.com/id/Lexer747/">
-                                <svg viewBox="0 0 100 100" width="24" height="24" fill="currentColor">{{f: ../images/thirdparty/steam2.svg}}</svg>
-                                <span class="ps-2 self-center whitespace-nowrap">Steam</span>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-                <li class="mb-2" >
-                    <p>Copyright © {{current-year:}}
-                        <span class="text-cyan-400 font-semibold">{{me:}}</span> - <span class="text-gray-500">
-                            <a class="hover:text-white" href="{{abs-root:}}license.html">Licensed</a> under
-                            <a class="font-semibold hover:text-white" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
-                        </span>
-                    </p>
-                </li>
-            </ul>
+    <div class="sidebar-footer" aria-label="Sidebar Footer">
+        <div class="sidebar-socials">
+            <a class="sidebar-social link" href="https://github.com/Lexer747">
+                <svg viewBox="0 0 100 100" width="24" height="24" fill="currentColor">{{f: ../images/thirdparty/github.svg}}</svg>
+                <span class="sidebar-social-name">Github</span>
+            </a>
+            <a class="sidebar-social link" href="https://www.linkedin.com/in/alex-lewis-718332137/">
+                <svg viewBox="0 0 100 100" width="24" height="24" fill="currentColor">{{f: ../images/thirdparty/linkedin.svg}}</svg>
+                <span class="sidebar-social-name">LinkedIn</span>
+            </a>
+            <a class="sidebar-social link" href="https://steamcommunity.com/id/Lexer747/">
+                <svg viewBox="0 0 100 100" width="24" height="24" fill="currentColor">{{f: ../images/thirdparty/steam2.svg}}</svg>
+                <span class="sidebar-social-name">Steam</span>
+            </a>
         </div>
+        <p>Copyright © {{current-year:}}
+            <span class="sidebar-me">{{me:}}</span> - <span class="sidebar-license">
+                <a href="{{abs-root:}}license.html">Licensed</a> under
+                <a class="sidebar-license-name" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+            </span>
+        </p>
     </div>
 </div>
 
-<div class="min-xl:hidden bg-cyan-950 text-white" aria-label="Topbar">
-    <a class="flex flex-row justify-center pt-2 pl-2 pr-2" href="{{home-url:}}">
+<div class="topbar" aria-label="Topbar">
+    <a class="topbar-home" href="{{home-url:}}">
         <img src="{{image-url: ../images/flower.svg}}" viewBox="0 0 600 600" width="40" height="40" />
-        <span class="ps-4 self-center whitespace-nowrap text-cyan-400 font-semibold text-lg group-hover:text-white">Lexer747</span>
+        <span class="topbar-title">Lexer747</span>
     </a>
-    <div class="flex flex-row justify-center mt-1 pt-1">
-        <hr class="ml-1/6 w-5/6 rounded-sm h-px text-gray-400">
-    </div>
-    <ul class="flex flex-wrap items-center justify-center text-gray-900">
-        <a href="{{home-url:}}" class="m-2 flex items-center text-center p-2 rounded-lg hover:bg-cyan-900 group">
-            <svg class="w-5 h-5 transition duration-75 text-gray-600 group-hover:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="23" height="22" fill="currentColor" viewBox="0 0 245 295">
+    <hr class="topbar-line">
+    <div class="topbar-links">
+        <a class="topbar-page" href="{{home-url:}}">
+            <svg class="topbar-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="23" height="22" fill="currentColor" viewBox="0 0 245 295">
                 {{f: ../images/pages.svg}}
             </svg>
-            <span class="ms-3 text-gray-400 group-hover:text-white">All Posts</span>
+            <span>All Posts</span>
         </a>
-        <a href="{{abs-root:}}osrs-timeline/index.html" class="m-2 flex items-center text-center p-2 rounded-lg hover:bg-cyan-900 group">
-            <svg class="w-5 h-5 transition duration-75 text-gray-600 group-hover:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="23" height="22" fill="currentColor" viewBox="0 0 800 800">
+        <a class="topbar-page" href="{{abs-root:}}osrs-timeline/index.html">
+            <svg class="topbar-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="23" height="22" fill="currentColor" viewBox="0 0 800 800">
                 {{f: ../images/thirdparty/events-outlined-calendar.svg}}
             </svg>
-            <span class="ms-3 text-gray-400 group-hover:text-white">OSRS Journey</span>
+            <span>OSRS Journey</span>
         </a>
-        <li class="flex flex-row flex-nowrap items-center ml-2 group">
-            <a class="flex text-cyan-400 group-hover:text-white" href="https://github.com/Lexer747">
-                <svg viewBox="0 0 100 100" width="20" height="20" fill="currentColor">{{f: ../images/thirdparty/github.svg}}</svg>
-            </a>
-        </li>
-        <li class="flex flex-row flex-nowrap items-center ml-2 group">
-            <a class="flex text-cyan-400 group-hover:text-white" href="https://www.linkedin.com/in/alex-lewis-718332137/">
-                <svg viewBox="0 0 100 100" width="20" height="20" fill="currentColor">{{f: ../images/thirdparty/linkedin.svg}}</svg>
-            </a>
-        </li>
-        <li class="flex flex-row flex-nowrap items-center ml-2 group">
-            <a class="flex text-cyan-400 group-hover:text-white" href="https://steamcommunity.com/id/Lexer747/">
-                <svg viewBox="0 0 100 100" width="20" height="20" fill="currentColor">{{f: ../images/thirdparty/steam2.svg}}</svg>
-            </a>
-        </li>
-    </ul>
+        <a class="topbar-social link" href="https://github.com/Lexer747" aria-label="Github">
+            <svg viewBox="0 0 100 100" width="20" height="20" fill="currentColor">{{f: ../images/thirdparty/github.svg}}</svg>
+        </a>
+        <a class="topbar-social link" href="https://www.linkedin.com/in/alex-lewis-718332137/" aria-label="LinkedIn">
+            <svg viewBox="0 0 100 100" width="20" height="20" fill="currentColor">{{f: ../images/thirdparty/linkedin.svg}}</svg>
+        </a>
+        <a class="topbar-social link" href="https://steamcommunity.com/id/Lexer747/" aria-label="Steam">
+            <svg viewBox="0 0 100 100" width="20" height="20" fill="currentColor">{{f: ../images/thirdparty/steam2.svg}}</svg>
+        </a>
+    </div>
 </div>
